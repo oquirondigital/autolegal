@@ -16,22 +16,25 @@ Landing page da AutoLegal (regularização de carros e motos antigos), feita pel
 - [ ] Ajustar o controlador de dados na Política de Privacidade para a razão social (hoje diz "AutoLegal").
 - [x] Lucas Natal Guarda é advogado (confirmado em 22/12/2026).
 - [ ] Advogado revisar e aprovar: Dúvidas frequentes, Cuidado com atalhos, Glossário do porta-luvas, Política de Privacidade.
-- [ ] Instagram: informar o @ para incluir link no rodapé e no `sameAs` do Schema.
+- [x] Instagram @autolegaloficial no rodapé e no `sameAs` do Schema (22/12/2026).
 - [x] Autorizações de imagem (Gigante, 3100, F1, placas, vídeo da picape amarela) — confirmadas em 22/12/2026.
 
-### Rastreamento (antes dos anúncios)
+### Rastreamento (fica para a fase de anúncios: falta criar a página do Facebook e a BM)
 - [ ] Instalar GA4 (ID) e pixel da Meta (ID). O formulário já dispara `dataLayer.push({event:'lead_whatsapp'})` e `fbq('track','Lead')` ao enviar.
 - [ ] Adicionar aviso de cookies junto com as tags.
 
 ### Mudança para o domínio autolegaloficial.com.br
-- [ ] Registrar o domínio no CNPJ do cliente (Registro.br).
-- [ ] Criar o arquivo `CNAME` com `autolegaloficial.com.br` e configurar o DNS (registros A do GitHub Pages + CNAME do www).
-- [ ] **Remover `<meta name="robots" content="noindex,nofollow">`** do `index.html` e da `privacidade/index.html`.
-- [ ] Trocar `https://oquirondigital.github.io/autolegal/` pelo domínio novo em: `canonical`, `og:url`, `og:image` e Schema (`url`, `image`, `logo`).
-- [ ] Criar `robots.txt` e `sitemap.xml` e cadastrar no Google Search Console.
-- [ ] Criar e-mail contato@autolegaloficial.com.br e trocar o Gmail no rodapé, no Schema e na Política de Privacidade.
+- [x] Domínio registrado (DNS no Registro.br: a.auto.dns.br / b.auto.dns.br).
+- [x] Arquivo `CNAME` com `autolegaloficial.com.br` criado.
+- [ ] DNS no Registro.br: 4 registros A + 4 AAAA do GitHub Pages no domínio raiz e CNAME `www` → `oquirondigital.github.io`.
+- [ ] GitHub › Settings › Pages: conferir o domínio e marcar "Enforce HTTPS" quando o certificado sair.
+- [ ] **Remover `<meta name="robots" content="noindex,nofollow">`** do `index.html` e da `privacidade/index.html` depois que o cliente aprovar os textos e o uso do nome.
+- [x] Endereços trocados para o domínio em `canonical`, `og:url`, `og:image` e Schema.
+- [x] `robots.txt` e `sitemap.xml` criados.
+- [ ] Cadastrar no Google Search Console (depois de remover o noindex).
+- [ ] (Adiado) E-mail no domínio; por ora segue o Gmail.
 - [ ] Rodar o PageSpeed Insights no domínio final.
 - [ ] Testar a prévia do link no WhatsApp (pode ser preciso usar o depurador de compartilhamento da Meta para atualizar o cache).
 
 ### Operação
-- [ ] Confirmar que o (49) 98412-0770 é o número que atende os leads (ideal: WhatsApp Business com respostas rápidas).
+- [x] (49) 98412-0770 confirmado para atender os leads.
