@@ -90,6 +90,19 @@ h1,h2,h3,.intro strong{font-family:"Avenir Next",system-ui,sans-serif;font-weigh
 .hero-sub{margin:14px 0 0;font-size:clamp(1.1rem,1.7vw,1.45rem);font-weight:400;line-height:1.35;color:#e9e1cf;max-width:34ch}
 
 .hero .actions{margin-top:30px}
+
+/* Logo: placa presa nas duas pontas, gira no eixo horizontal */
+.wordmark{perspective:700px}
+.brand-image{transform-origin:50% 50%;backface-visibility:visible;will-change:transform}
+@keyframes placa-gira{
+ 0%{transform:rotateX(0)}
+ 55%{transform:rotateX(372deg)}
+ 72%{transform:rotateX(354deg)}
+ 86%{transform:rotateX(363deg)}
+ 100%{transform:rotateX(360deg)}
+}
+.wordmark:hover .brand-image,.brand-image.gira{animation:placa-gira 1.6s cubic-bezier(.45,.05,.3,1) both}
+@media(prefers-reduced-motion:reduce){.wordmark:hover .brand-image,.brand-image.gira{animation:none}}
 </style>
 </head>
 <body id="inicio">
@@ -272,6 +285,13 @@ back.addEventListener('click', () => {
 });
 renderIntakeStep();
 intake.hidden = false;
+</script>
+<script>
+(function(){var l=document.querySelector('.brand-image');if(!l)return;
+function gira(){l.classList.remove('gira');void l.offsetWidth;l.classList.add('gira');}
+l.addEventListener('animationend',function(){l.classList.remove('gira')});
+if(window.matchMedia('(hover: none)').matches){setTimeout(gira,900);l.addEventListener('click',function(e){gira()});}
+})();
 </script>
 </body>
 </html>
