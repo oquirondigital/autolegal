@@ -11,10 +11,11 @@ Landing page da AutoLegal (regularização de carros e motos antigos), feita pel
 ## Pendências
 
 ### Antes de publicar (cliente)
-- [ ] Confirmar com os advogados os números da OAB já publicados no rodapé (Vlademir Bosco OAB/SC 38.606; Lucas Natal Guarda OAB/SC 33.685), tirados do Cadastro Nacional dos Advogados em 22/12/2026.
+- [ ] Confirmar o número da OAB do Vlademir publicado no rodapé (OAB/SC 38.606, tirado do Cadastro Nacional dos Advogados em 22/12/2026).
+- [x] Cliente pediu para não usar nenhuma informação do Lucas por enquanto; site mostra só o Vlademir (22/12/2026).
 - [ ] Confirmar com o Vlademir se o uso do nome "AutoLegal" está ok perante a OAB/SC (o CNPJ é "Vlademir Bosco Sociedade Individual de Advocacia"; o Código de Ética pede o nome do advogado ou da sociedade + número da OAB na publicidade).
-- [ ] Ajustar o controlador de dados na Política de Privacidade para a razão social (hoje diz "AutoLegal").
-- [x] Lucas Natal Guarda é advogado (confirmado em 22/12/2026).
+- [x] Política de Privacidade: controlador = Vlademir Bosco Sociedade Individual de Advocacia (CNPJ 62.440.618/0001-20), com a AutoLegal como marca.
+- [ ] Quando a AutoLegal tiver CNPJ próprio: trocar o controlador e o CNPJ na Política de Privacidade.
 - [ ] Advogado revisar e aprovar: Dúvidas frequentes, Cuidado com atalhos, Glossário do porta-luvas, Política de Privacidade.
 - [x] Instagram @autolegaloficial no rodapé e no `sameAs` do Schema (22/12/2026).
 - [x] Autorizações de imagem (Gigante, 3100, F1, placas, vídeo da picape amarela) — confirmadas em 22/12/2026.
