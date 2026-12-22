@@ -587,6 +587,14 @@ footer .button.secondary:hover{background:#f6efe114}
 @media(prefers-reduced-motion:reduce){.intake-nav #intake-next{animation:none}}
 
 .intake-ano input[type=range]{background:linear-gradient(90deg,#2f7a4b 0%,#2f7a4b var(--ok,80%),#8a5a12 var(--ok,80%),#8a5a12 var(--ex,90%),#8e2f1f var(--ex,90%),#8e2f1f 100%)!important}
+
+/* Correção: botão flutuante volta a ficar fixo no canto direito */
+.wa-float{position:fixed!important;right:18px;bottom:18px;left:auto;top:auto}
+@media(max-width:650px){.wa-float{right:14px;bottom:14px}}
+
+/* Rodapé: porta-luvas e linha final alinhados com o conteúdo */
+.porta-luvas,.rodape-final{padding-inline:0!important;width:min(1240px,calc(100% - 36px));margin-inline:auto}
+@media(max-width:650px){.rodape-final{padding-bottom:90px}}
 </style>
 </head>
 <body id="inicio">
