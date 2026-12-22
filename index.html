@@ -470,6 +470,45 @@ footer .button.secondary:hover{background:#f6efe114}
 .rodape-final a{color:#f6efe1cc;text-decoration:underline;text-underline-offset:3px}
 .rodape-final a:hover{color:var(--dourado)}
 @media(max-width:650px){.rodape-final{padding-bottom:90px}}
+
+/* Botão final do formulário */
+.intake-nav .intake-enviar{background:var(--dourado)!important;border-color:var(--dourado)!important;color:var(--texto-sobre-dourado)!important;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+.intake-nav .intake-enviar:hover{background:var(--dourado-claro)!important}
+.intake-nav .intake-enviar .wa-icon{width:20px;height:20px}
+.intake-ok h3{font-size:1.4rem;margin:4px 0 6px}
+.intake-ok p{margin:0 0 8px}
+.intake-ok-alt{font-size:.92rem;color:#4b6358}
+.intake-ok-alt a{color:var(--dourado-escuro);font-weight:600}
+/* Selo em dourado */
+.intake-selo{background:var(--dourado);color:var(--texto-sobre-dourado)!important;border-color:var(--dourado);font-weight:700}
+.intake-lead{margin-bottom:22px}
+/* Como funciona: números dourados + animação */
+.process-steps li::before{background:var(--dourado)!important;color:var(--texto-sobre-dourado)!important;border-color:var(--dourado)!important;font-weight:700}
+.process-steps{position:relative}
+.process-steps li{transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease}
+.process-steps li:hover{transform:translateY(-6px);box-shadow:0 26px 50px -28px #08271e99;border-color:#d4a04c80}
+.process-steps li:hover::before{transform:scale(1.12) rotate(-8deg)}
+.process-steps li::before{transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+@media(min-width:861px){
+ .process-steps::after{content:"";position:absolute;left:4%;right:4%;top:45px;height:2px;z-index:0;background:linear-gradient(90deg,var(--dourado),var(--dourado)) 0/0% 100% no-repeat,repeating-linear-gradient(90deg,#9a6b1c55 0 8px,transparent 8px 16px);transition:background-size 1.6s ease .3s}
+ .process-steps li{position:relative;z-index:1}
+ #como-funciona.ativo .process-steps::after{background-size:100% 100%,auto}
+}
+.js-anim #como-funciona .process-header,.js-anim #como-funciona .process-steps li{opacity:0;transform:translateY(28px)}
+.js-anim #como-funciona.ativo .process-header{opacity:1;transform:none;transition:opacity .6s ease,transform .6s ease}
+.js-anim #como-funciona.ativo .process-steps li{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.3,1),box-shadow .35s,border-color .35s}
+.js-anim #como-funciona.ativo .process-steps li:nth-child(1){transition-delay:.15s}
+.js-anim #como-funciona.ativo .process-steps li:nth-child(2){transition-delay:.35s}
+.js-anim #como-funciona.ativo .process-steps li:nth-child(3){transition-delay:.55s}
+.js-anim #como-funciona.ativo .process-steps li:nth-child(4){transition-delay:.75s}
+.js-anim #como-funciona.ativo .process-steps li::before{animation:numero .6s cubic-bezier(.3,1.6,.5,1) both}
+.js-anim #como-funciona.ativo .process-steps li:nth-child(1)::before{animation-delay:.35s}
+.js-anim #como-funciona.ativo .process-steps li:nth-child(2)::before{animation-delay:.55s}
+.js-anim #como-funciona.ativo .process-steps li:nth-child(3)::before{animation-delay:.75s}
+.js-anim #como-funciona.ativo .process-steps li:nth-child(4)::before{animation-delay:.95s}
+@keyframes numero{from{transform:scale(.3) rotate(-90deg);opacity:0}to{transform:none;opacity:1}}
+.js-anim #como-funciona.ativo .process-steps li:hover{transform:translateY(-6px);transition-delay:0s}
+@media(prefers-reduced-motion:reduce){.js-anim #como-funciona .process-header,.js-anim #como-funciona .process-steps li{opacity:1!important;transform:none!important;transition:none!important}.js-anim #como-funciona .process-steps li::before{animation:none!important}}
 </style>
 </head>
 <body id="inicio">
@@ -550,12 +589,8 @@ footer .button.secondary:hover{background:#f6efe114}
 <div class="intake-intro">
 <p class="intake-selo">Avaliação inicial sem compromisso</p>
 <h2>Descubra se o seu clássico pode ser regularizado</h2>
-<p class="intake-lead">Responda 3 perguntas rápidas. A mensagem chega pronta no WhatsApp dos advogados, e você revisa tudo antes de enviar.</p>
-<ul class="intake-beneficios">
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 9v4l2.5 2M9 3h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span><strong>Menos de 1 minuto</strong>Só cliques e duas respostas curtas.</span></li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span><strong>Sem compromisso</strong>Você decide se quer seguir depois da conversa.</span></li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9h8M8 12h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span><strong>Conversa com advogados</strong>Quem responde é quem conduz o caso.</span></li>
-</ul>
+<p class="intake-lead">Responda 3 perguntas rápidas. No final, o WhatsApp abre com a mensagem pronta para os advogados.</p>
+
 <details class="intake-dica"><summary>O que ajuda na análise do seu caso</summary>
 <ul class="checklist"><li>Marca, modelo e ano aproximado.</li><li>Cidade e estado onde o veículo está.</li><li>Como e quando o veículo chegou até você.</li><li>Documentos disponíveis e em nome de quem ele consta, se souber.</li><li>Pendência ou restrição que motivou o contato.</li><li>Recibos, registros ou fotos antigas que ajudem a contar a história do veículo, se houver.</li></ul></details>
 </div>
@@ -589,8 +624,8 @@ footer .button.secondary:hover{background:#f6efe114}
 <label class="intake-input">Estado de conservação<select name="estado" required><option value="">Selecione</option><option>Conservado e em funcionamento</option><option>Restaurado</option><option>Em restauração</option><option>Parado ou para restaurar</option><option>Não sei informar</option></select></label>
 <label class="intake-input">Situação documental<select name="documentos" required><option value="">Selecione</option><option>Sem documento disponível</option><option>Registrado em nome de outra pessoa</option><option>Com bloqueio ou restrição</option><option>Outra situação</option><option>Não sei informar</option></select></label>
 </fieldset>
-<div class="intake-panel" hidden><h3 tabindex="-1">Revise sua mensagem</h3><p class="intake-summary" id="intake-summary"></p><p>O site prepara a mensagem. Você decide se quer enviá-la no WhatsApp.</p></div>
-<div class="intake-nav"><button type="button" id="intake-back" hidden>Voltar</button><button type="submit" id="intake-next">Continuar</button><a id="intake-whatsapp" target="_blank" rel="noopener noreferrer" hidden>Enviar no WhatsApp</a></div>
+<div class="intake-panel intake-ok" hidden><h3 tabindex="-1">Tudo certo! 🎉</h3><p>Abrimos o WhatsApp com a sua mensagem pronta. É só tocar em enviar.</p><p class="intake-ok-alt">O WhatsApp não abriu? <a id="intake-whatsapp" target="_blank" rel="noopener noreferrer">Clique aqui para abrir</a>.</p></div>
+<div class="intake-nav"><button type="button" id="intake-back" hidden>Voltar</button><button type="submit" id="intake-next">Continuar</button></div>
 </form></div></div></section>
 <section class="section paper" id="duvidas"><div class="wrap grid"><h2>Dúvidas frequentes</h2><div>
 <details><summary>Que veículos são atendidos?</summary><p>O foco são carros antigos e motos de coleção, incluindo picapes clássicas e veículos exóticos. O enquadramento depende das características e da situação documental do veículo.</p></details>
@@ -636,20 +671,20 @@ const panels = Array.from(intake.querySelectorAll('.intake-panel'));
 const back = document.querySelector('#intake-back');
 const next = document.querySelector('#intake-next');
 const whatsapp = document.querySelector('#intake-whatsapp');
-const galleryImages = gallery.querySelectorAll('img');
+const WA_ICON = '<svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2a9.8 9.8 0 0 0-8.4 14.9L2.3 21.7l4.8-1.3A9.8 9.8 0 1 0 12 2.2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.6 7.3c.3-.4.8-.4 1.1-.1l1.1 1.6c.2.3.2.7 0 1l-.6.7c.5 1.1 1.4 2 2.5 2.5l.7-.6c.3-.2.7-.3 1-.1l1.6 1.1c.3.2.4.7.1 1.1-.6.8-1.5 1.2-2.4 1-2.9-.7-5.1-2.9-5.8-5.8-.2-.9.1-1.8.7-2.4z" fill="currentColor"/></svg>';
 let currentStep = 0;
 
 function renderIntakeStep(focusHeading = false) {
-  const reviewing = currentStep === panels.length - 1;
+  const done = currentStep === panels.length - 1;
   panels.forEach((panel, index) => {
     panel.hidden = index !== currentStep;
     if (panel instanceof HTMLFieldSetElement) panel.disabled = panel.hidden;
   });
-  back.hidden = currentStep === 0;
-  next.hidden = reviewing;
-  next.textContent = currentStep === 2 ? 'Revisar mensagem' : 'Continuar';
-  whatsapp.hidden = !reviewing;
-  document.querySelector('#intake-step').innerHTML = reviewing ? '<strong>Pronto!</strong> Revise e envie' : 'Etapa ' + (currentStep + 1) + ' de 3 <span>· ' + ['Veículo','Localização','Situação'][currentStep] + '</span>';
+  back.hidden = currentStep === 0 || done;
+  next.hidden = done;
+  next.classList.toggle('intake-enviar', currentStep === 2);
+  next.innerHTML = currentStep === 2 ? WA_ICON + 'Enviar no WhatsApp' : 'Continuar';
+  document.querySelector('#intake-step').innerHTML = done ? '<strong>Concluído</strong>' : 'Etapa ' + (currentStep + 1) + ' de 3 <span>· ' + ['Veículo','Localização','Situação'][currentStep] + '</span>';
   document.querySelector('#intake-progress').value = Math.min(currentStep + 1, 3);
   (function(){var f=[33,66,100,100][currentStep]||100;var ang=-90+180*f/100;
    var pt=document.querySelector('#velo-ponteiro'),ar=document.querySelector('#velo-arco');
@@ -671,8 +706,12 @@ intake.addEventListener('submit', (event) => {
       'Estado de conservação: ' + fields.estado.value,
       'Situação documental: ' + fields.documentos.value
     ].join(String.fromCharCode(10));
-    document.querySelector('#intake-summary').textContent = message;
-    whatsapp.href = 'https://wa.me/5549984120770?text=' + encodeURIComponent(message);
+    const url = 'https://wa.me/5549984120770?text=' + encodeURIComponent(message);
+    whatsapp.href = url;
+    window.dataLayer = window.dataLayer || []; window.dataLayer.push({event:'lead_whatsapp', tipo: fields.tipo.value, uf: fields.uf.value});
+    if (typeof window.fbq === 'function') window.fbq('track','Lead');
+    const win = window.open(url, '_blank');
+    if (!win) window.location.href = url;
   }
   currentStep += 1;
   renderIntakeStep(true);
@@ -732,6 +771,11 @@ io.observe(f);if(h)io.observe(h);})();
  r.addEventListener('input',upd); upd();
  cta.addEventListener('click',function(){var a=document.querySelector('#intake-form input[name="ano"]'); if(a) a.value=r.value;});
 })();
+</script>
+<script>
+(function(){var sec=document.querySelector('#como-funciona');if(!sec||!('IntersectionObserver' in window))return;
+document.documentElement.classList.add('js-anim');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){sec.classList.add('ativo');io.disconnect();}})},{threshold:.25});io.observe(sec);})();
 </script>
 </body>
 </html>
