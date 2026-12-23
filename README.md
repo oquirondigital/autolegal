@@ -29,7 +29,7 @@ Landing page da AutoLegal (regularização de carros e motos antigos), feita pel
 - [x] Arquivo `CNAME` com `autolegaloficial.com.br` criado.
 - [ ] DNS no Registro.br: 4 registros A + 4 AAAA do GitHub Pages no domínio raiz e CNAME `www` → `oquirondigital.github.io`.
 - [ ] GitHub › Settings › Pages: conferir o domínio e marcar "Enforce HTTPS" quando o certificado sair.
-- [ ] **Remover `<meta name="robots" content="noindex,nofollow">`** do `index.html` e da `privacidade/index.html` depois que o cliente aprovar os textos e o uso do nome.
+- [x] `noindex` removido do index.html e da privacidade/index.html (23/12/2026).
 - [x] Endereços trocados para o domínio em `canonical`, `og:url`, `og:image` e Schema.
 - [x] `robots.txt` e `sitemap.xml` criados.
 - [ ] Cadastrar no Google Search Console (depois de remover o noindex).
