@@ -23,8 +23,9 @@
 <meta property="og:image:alt" content="Picape clássica verde em uma garagem, com o logo da AutoLegal">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LegalService", "name": "AutoLegal", "description": "Regularize seu carro ou moto antiga, mesmo sem documentação, com acompanhamento jurídico do início ao fim. Avaliação inicial sem compromisso, em todo o Brasil.", "url": "https://autolegaloficial.com.br/", "image": "https://autolegaloficial.com.br/assets/img/og-autolegal.jpg", "logo": "https://autolegaloficial.com.br/assets/img/logo-autolegal.webp", "telephone": "+55-49-98412-0770", "email": "autolegaloficial@gmail.com", "address": {"@type": "PostalAddress", "addressLocality": "Chapecó", "addressRegion": "SC", "addressCountry": "BR"}, "areaServed": {"@type": "Country", "name": "Brasil"}, "sameAs": ["https://www.instagram.com/autolegaloficial/"], "knowsAbout": ["Regularização de veículos antigos", "Usucapião de bem móvel", "Alvará judicial", "Veículos de coleção"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
+<link rel="preload" href="assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Figtree";font-style:normal;font-display:swap;font-weight:300 900;src:url("assets/fonts/figtree.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
 :root{
  --verde-noite:#071d16;--verde:#0b2a20;--verde-card:#0e2c22;--verde-processo:#103429;--verde-texto:#08271e;
  --creme:#f6efe1;--creme-suave:#e9e1cf;--papel:#fffaf1;--texto-suave:#c9d6cd;
@@ -1012,7 +1013,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 <script>
 (function(){var v=document.querySelector('#video-picape'),b=document.querySelector('#video-som');if(!v)return;
  function carrega(){if(!v.src&&v.dataset.src){v.src=v.dataset.src;v.load();}}
- if('IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){carrega();o.disconnect();}},{rootMargin:'600px 0px'}).observe(v);}else carrega();
+ if('IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){carrega();o.disconnect();}},{rootMargin:'200px 0px'}).observe(v);}else carrega();
  var reduz=matchMedia('(prefers-reduced-motion: reduce)').matches;
  if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){
    if(e.isIntersecting){ carrega(); if(!reduz||!v.muted){ var p=v.play(); if(p&&p.catch)p.catch(function(){}); } }
