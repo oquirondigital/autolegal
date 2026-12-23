@@ -11,9 +11,9 @@ Landing page da AutoLegal (regularização de carros e motos antigos), feita pel
 ## Pendências
 
 ### Antes de publicar (cliente)
-- [ ] Confirmar o número da OAB do Vlademir publicado no rodapé (OAB/SC 38.606, tirado do Cadastro Nacional dos Advogados em 22/12/2026).
+- [x] OAB/SC 38.606 do Vlademir confirmada pelo cliente (23/12/2026).
 - [x] Cliente pediu para não usar nenhuma informação do Lucas por enquanto; site mostra só o Vlademir (22/12/2026).
-- [ ] Confirmar com o Vlademir se o uso do nome "AutoLegal" está ok perante a OAB/SC (o CNPJ é "Vlademir Bosco Sociedade Individual de Advocacia"; o Código de Ética pede o nome do advogado ou da sociedade + número da OAB na publicidade).
+- [x] Uso do nome "AutoLegal" autorizado pelo cliente (23/12/2026).
 - [x] Política de Privacidade: controlador = Vlademir Bosco Sociedade Individual de Advocacia (CNPJ 62.440.618/0001-20), com a AutoLegal como marca.
 - [ ] Quando a AutoLegal tiver CNPJ próprio: trocar o controlador e o CNPJ na Política de Privacidade.
 - [ ] Advogado revisar e aprovar: Dúvidas frequentes, Cuidado com atalhos, Glossário do porta-luvas, Política de Privacidade.
